@@ -23,7 +23,6 @@ export default function SigninScreen() {
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const apiurl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const [checkingSession, setCheckingSession] = useState(true);
 
   const handleLogin = async () => {

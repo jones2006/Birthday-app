@@ -33,7 +33,7 @@ export default function RootLayout() {
       <Stack.Screen
         name="Notification"
         options={{
-          title: "Notifications",
+          title: "Developer Credits",
           headerShown: true,
           headerTitleAlign: "center",
           headerStyle: {

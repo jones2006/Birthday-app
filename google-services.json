@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733274749669",
+    "project_id": "birthdayhub-a822d",
+    "storage_bucket": "birthdayhub-a822d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733274749669:android:9b84aa328b3a53220a720c",
+        "android_client_info": {
+          "package_name": "com.jones_j.Birthdayapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCloWvv7k5g3qjpHxgoe14J6ifH8BbdBXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

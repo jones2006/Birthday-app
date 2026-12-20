@@ -1,9 +1,10 @@
-import { FontAwesome5, MaterialCommunityIcons } from "@expo/vector-icons";
+import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
 import {
   ActivityIndicator,
   Image,
+  Modal,
   ScrollView,
   Text,
   TouchableOpacity,
@@ -174,10 +175,7 @@ export default function HomeScreen() {
   );
 
   return (
-    <View
-      className="flex-1"
-      style={{ backgroundColor: Colors.background }}
-    >
+    <View className="flex-1" style={{ backgroundColor: Colors.background }}>
       <ScrollView
         className="flex-1 px-6 pt-6 pb-12"
         showsVerticalScrollIndicator={false}
@@ -403,7 +401,7 @@ export default function HomeScreen() {
                         } Year`,
                       },
                     });
-                  }, 100);
+                  }, 5);
                 }}
                 className="w-52 bg-white rounded-3xl border border-[#E2E0FF] p-4 items-center"
               >
@@ -457,46 +455,57 @@ export default function HomeScreen() {
             </TouchableOpacity>
           </View>
         )}
-
-        {/* <View className="w-full gap-5 mt-5"> */}
-          {/* Quick Actions Header */}
-          {/* <Text
-            className="text-xl font-bold"
-            style={{ backgroundColor: Colors.background }}
-          >
-            Quick Actions
-          </Text> */}
-
-          {/* Quick Actions Grid Buttons */}
-          {/* <TouchableOpacity
-            onPress={() => router.push("/(tabs)/Studirectory")}
-            className="bg-white rounded-2xl border border-[#E2E0FF] flex-row items-center justify-center shadow-sm gap-3 px-2 py-4"
-          >
-            <View className="w-14 h-14 rounded-xl bg-[#5636E9]/10 items-center justify-center">
-              <FontAwesome5 name="users" size={20} color="#5636E9" />
-            </View>
-
-            <Text className="text-base font-bold text-[#17143A]">
-              Student Directory
-            </Text>
-          </TouchableOpacity> */}
-        {/* </View> */}
       </ScrollView>
 
-      {/* Full-screen loading overlay while opening the poster */}
-      {openingPosterId !== null && (
+      {/* POSTER LOADING MODAL */}
+      <Modal
+        visible={openingPosterId !== null}
+        transparent
+        animationType="fade"
+        statusBarTranslucent
+        navigationBarTranslucent
+        onRequestClose={() => {}}
+      >
         <View
-          className="absolute inset-0 items-center justify-center z-50"
-          style={{ backgroundColor: "rgba(0, 0, 0, 0.35)" }}
+          className="flex-1 items-center justify-center px-8"
+          style={{
+            backgroundColor: "rgba(23, 20, 58, 0.48)",
+          }}
         >
-          <View className="bg-white rounded-2xl px-8 py-6 items-center shadow-lg">
-            <ActivityIndicator size="large" color="#5636E9" />
-            <Text className="text-base font-semibold text-[#17143A] mt-3">
-              Preparing Poster...
+          <View
+            className="w-full max-w-[290px] bg-white rounded-[28px] items-center px-6 py-8"
+            style={{
+              elevation: 12,
+              shadowColor: "#000",
+              shadowOffset: {
+                width: 0,
+                height: 8,
+              },
+              shadowOpacity: 0.15,
+              shadowRadius: 20,
+            }}
+          >
+            {/* LOADING INDICATOR */}
+            <View className="w-16 h-16 rounded-full bg-[#5636E9]/10 items-center justify-center">
+              <ActivityIndicator size="large" color="#5636E9" />
+            </View>
+
+            {/* TITLE */}
+            <Text className="mt-5 text-xl font-bold text-[#17143A]">
+              Preparing Poster
+            </Text>
+
+            {/* DESCRIPTION */}
+            <Text className="mt-2 text-sm text-center text-[#77748F] leading-5">
+              Personalizing birthday wishes...
+            </Text>
+
+            <Text className="mt-3 text-xs font-medium text-[#A09BB7]">
+              Please wait a moment
             </Text>
           </View>
         </View>
-      )}
+      </Modal>
     </View>
   );
 }

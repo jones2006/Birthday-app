@@ -27,7 +27,7 @@ export default function RootLayout() {
         name="Home"
         options={{
           tabBarIcon: ({ color, size }) => (
-            <Foundation name="home" size={size} color={color} />
+            <Foundation name="home" size={size} color={String(color)} />
           ),
           title: "Birthday",
           headerShown: true,
@@ -36,7 +36,7 @@ export default function RootLayout() {
           headerStyle: {
             backgroundColor: Colors.primary,
             height: 135,
-            borderStartEndRadius: 60,
+            borderEndStartRadius: 60,
           },
           headerLeft: () => (
             <View className="flex-row items-center ml-10">
@@ -57,11 +57,7 @@ export default function RootLayout() {
                 onPress={() => router.navigate("/(stack)/Notification")}
                 className="w-14 h-14 rounded-full bg-white/15 items-center justify-center border border-white/20 relative"
               >
-                <Ionicons
-                  name="notifications-outline"
-                  size={20}
-                  color="#FFFFFF"
-                />
+                <Ionicons name="code-outline" size={20} color="#FFFFFF" />
                 {/* Alert Badge Dot */}
                 <View className="w-2.5 h-2.5 bg-[#FF9B54] rounded-full absolute top-2 right-2 border border-[#5636E9]" />
               </TouchableOpacity>
@@ -85,7 +81,7 @@ export default function RootLayout() {
             <MaterialCommunityIcons
               name="account-supervisor"
               size={size}
-              color={color}
+              color={String(color)}
             />
           ),
           headerShown: true,
@@ -115,7 +111,11 @@ export default function RootLayout() {
         name="Profile"
         options={{
           tabBarIcon: ({ color, size }) => (
-            <MaterialCommunityIcons name="account" size={size} color={color} />
+            <MaterialCommunityIcons
+              name="account"
+              size={size}
+              color={String(color)}
+            />
           ),
           title: "Profile Settings",
           headerShown: true,

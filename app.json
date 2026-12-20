@@ -2,7 +2,7 @@
   "expo": {
     "name": "Birthday-app",
     "slug": "Birthday-app",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/adpative-icon.png",
     "scheme": "birthdayapp",
@@ -18,7 +18,9 @@
         "monochromeImage": "./assets/images/adpative-icon.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.jones_j.Birthdayapp"
+      "package": "com.jones_j.Birthdayapp",
+      "googleServicesFile": "./google-services.json",
+      "permissions": ["android.permission.POST_NOTIFICATIONS"]
     },
     "web": {
       "output": "static",
@@ -34,7 +36,124 @@
           "imageWidth": 200
         }
       ],
-      "expo-sharing"
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#5636E9",
+          "defaultChannel": "birthday"
+        }
+      ],
+      "expo-sharing",
+      "expo-asset",
+      [
+        "expo-font",
+        {
+          "android": {
+            "fonts": [
+              {
+                "fontFamily": "ionicons",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "material-community",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "material",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialIcons.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "foundation",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Foundation.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "FontAwesome",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "feather",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Feather.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "anticon",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/AntDesign.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "FontAwesome5Free-Brand",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "FontAwesome5Free-Regular",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "FontAwesome5Free-Light",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "FontAwesome5Free-Solid",
+                "fontDefinitions": [
+                  {
+                    "path": "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf",
+                    "weight": 400
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,
