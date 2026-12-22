@@ -100,17 +100,10 @@ The notification system uses scheduled backend tasks to deliver birthday reminde
 
 All birthday schedules are processed using the Indian Standard Time (IST) timezone.
 
-## 📱 Screenshots
+## 📱 App Showcase
 
 <!-- Add application screenshots here -->
 <img width="3479" height="3479" alt="download 1" src="https://github.com/user-attachments/assets/33709387-7053-40fe-b943-024adaa81e5b" />
-
-- Home Dashboard
-- Student Directory
-- Student Details
-- Birthday Poster Generator
-- User Profile
-- Developer Credits
 
 ## 🚀 Getting Started
 
